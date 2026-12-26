@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0C4A6E">
+  <title>Web Services | Freelance Web Developer</title>
+  <meta name="description" content="Web Services builds responsive, fast, and practical websites for small businesses and local companies—focused on clear design, clean code, and real enquiries.">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="Web Services | Freelance Web Developer">
+  <meta property="og:description" content="Modern, responsive websites for small businesses and local companies. Built with clean code and focused on turning visitors into enquiries.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Devicon (Real Colored Tech Icons) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Ambient Glass Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb orb-1"></span>
+    <span class="ambient-orb orb-2"></span>
+    <span class="ambient-orb orb-3"></span>
+  </div>
+
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- 1. Sticky Navigation Bar -->
+  <header class="site-header sticky-top" id="siteHeader">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand brand-mark d-inline-flex align-items-center gap-2" href="#home">
+          <span class="brand-monogram" aria-hidden="true">WS<span class="brand-dot">.</span></span>
+          <span class="brand-text" data-config-brand>Web Services</span>
+        </a>
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#primaryNav"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="toggler-line"></span>
+          <span class="toggler-line"></span>
+          <span class="toggler-line"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="primaryNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home" data-nav-link>Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about" data-nav-link>About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services" data-nav-link>Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills" data-nav-link>Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects" data-nav-link>Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact" data-nav-link>Contact</a>
+            </li>
+            <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+              <a class="btn btn-accent btn-sm nav-cta w-100 w-lg-auto" href="#contact">
+                Let's Talk
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero-section position-relative overflow-hidden">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <!-- Left Column -->
+          <div class="col-lg-6 hero-stagger">
+            <div class="status-pill d-inline-flex align-items-center gap-2 mb-4">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for freelance projects</span>
+            </div>
+
+            <h1 class="hero-title mb-3">
+              I Build <span class="text-accent">Modern Websites</span> That Help Businesses Grow.
+            </h1>
+
+            <p class="hero-role mb-3" aria-live="polite">
+              <span class="role-prefix" aria-hidden="true">&gt;</span>
+              <span class="role-text" id="typingRole">Web Developer</span><span class="typing-cursor" aria-hidden="true"></span>
+            </p>
+
+            <p class="hero-description mb-4">
+              I build responsive, fast, and practical websites for small businesses and local companies—focused on clear design, smooth navigation, and turning visitors into enquiries.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="#projects" class="btn btn-accent btn-hero">
+                View My Work
+                <i class="bi bi-arrow-down-right ms-1" aria-hidden="true"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline-subtle btn-hero">
+                Let's Discuss Your Project
+              </a>
+            </div>
+
+            <div class="hero-stack" aria-label="Core technologies">
+              <span>React</span>
+              <span class="stack-sep" aria-hidden="true">&middot;</span>
+              <span>Java</span>
+              <span class="stack-sep" aria-hidden="true">&middot;</span>
+              <span>Spring Boot</span>
+              <span class="stack-sep" aria-hidden="true">&middot;</span>
+              <span>Hibernate</span>
+              <span class="stack-sep" aria-hidden="true">&middot;</span>
+              <span>Node.js</span>
+              <span class="stack-sep" aria-hidden="true">&middot;</span>
+              <span>MySQL</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Developer Workspace Visual -->
+          <div class="col-lg-6 hero-stagger">
+            <div class="editor-shell">
+              <div class="editor-ambient" aria-hidden="true"></div>
+
+              <div class="editor-window">
+                <div class="editor-header">
+                  <div class="window-dots" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <div class="editor-tabs" role="tablist" aria-label="Code preview tabs">
+                    <button
+                      type="button"
+                      class="editor-tab active"
+                      role="tab"
+                      aria-selected="true"
+                      aria-controls="codePanelHtml"
+                      id="tabHtml"
+                      data-editor-tab="html"
+                    >
+                      <i class="bi bi-filetype-html" aria-hidden="true"></i>
+                      index.html
+                    </button>
+                    <button
+                      type="button"
+                      class="editor-tab"
+                      role="tab"
+                      aria-selected="false"
+                      aria-controls="codePanelCss"
+                      id="tabCss"
+                      data-editor-tab="css"
+                    >
+                      <i class="bi bi-filetype-css" aria-hidden="true"></i>
+                      styles.css
+                    </button>
+                  </div>
+                  <span class="editor-meta d-none d-sm-inline">UTF-8</span>
+                </div>
+
+                <div class="editor-body">
+                  <!-- HTML Tab Panel -->
+                  <div id="codePanelHtml" role="tabpanel" aria-labelledby="tabHtml" class="code-panel active" data-editor-panel="html">
+                    <pre class="code-pre"><code><span class="ln">01</span><span class="tok-tag">&lt;section</span> <span class="tok-attr">class</span>=<span class="tok-str">"service-overview"</span><span class="tok-tag">&gt;</span>
+<span class="ln">02</span>  <span class="tok-tag">&lt;div</span> <span class="tok-attr">class</span>=<span class="tok-str">"container"</span><span class="tok-tag">&gt;</span>
+<span class="ln">03</span>    <span class="tok-tag">&lt;h2&gt;</span>Clear structure for local customers<span class="tok-tag">&lt;/h2&gt;</span>
+<span class="ln">04</span>    <span class="tok-tag">&lt;p&gt;</span>Fast load times on mobile &amp; desktop.<span class="tok-tag">&lt;/p&gt;</span>
+<span class="ln">05</span>
+<span class="ln">06</span>    <span class="tok-tag">&lt;div</span> <span class="tok-attr">class</span>=<span class="tok-str">"row g-4"</span><span class="tok-tag">&gt;</span>
+<span class="ln">07</span>      <span class="tok-tag">&lt;div</span> <span class="tok-attr">class</span>=<span class="tok-str">"col-md-6"</span><span class="tok-tag">&gt;</span>...<span class="tok-tag">&lt;/div&gt;</span>
+<span class="ln">08</span>      <span class="tok-tag">&lt;div</span> <span class="tok-attr">class</span>=<span class="tok-str">"col-md-6"</span><span class="tok-tag">&gt;</span>...<span class="tok-tag">&lt;/div&gt;</span>
+<span class="ln">09</span>    <span class="tok-tag">&lt;/div&gt;</span>
+<span class="ln">10</span>
+<span class="ln">11</span>    <span class="tok-tag">&lt;a</span> <span class="tok-attr">href</span>=<span class="tok-str">"#contact"</span> <span class="tok-attr">class</span>=<span class="tok-str">"btn-enquiry"</span><span class="tok-tag">&gt;</span>
+<span class="ln">12</span>      WhatsApp Enquiry
+<span class="ln">13</span>    <span class="tok-tag">&lt;/a&gt;</span>
+<span class="ln">14</span>  <span class="tok-tag">&lt;/div&gt;</span>
+<span class="ln">15</span><span class="tok-tag">&lt;/section&gt;</span></code></pre>
+                  </div>
+
+                  <!-- CSS Tab Panel -->
+                  <div id="codePanelCss" role="tabpanel" aria-labelledby="tabCss" class="code-panel" data-editor-panel="css" hidden>
+                    <pre class="code-pre"><code><span class="ln">01</span><span class="tok-sel">.service-overview</span> {
+<span class="ln">02</span>  <span class="tok-attr">padding-block</span>: <span class="tok-str">clamp(3.5rem, 6vw, 5.5rem)</span>;
+<span class="ln">03</span>  <span class="tok-attr">border-bottom</span>: <span class="tok-str">1px solid #1E293B</span>;
+<span class="ln">04</span>}
+<span class="ln">05</span>
+<span class="ln">06</span><span class="tok-sel">.btn-enquiry</span> {
+<span class="ln">07</span>  <span class="tok-attr">display</span>: <span class="tok-str">inline-flex</span>;
+<span class="ln">08</span>  <span class="tok-attr">align-items</span>: <span class="tok-str">center</span>;
+<span class="ln">09</span>  <span class="tok-attr">min-height</span>: <span class="tok-str">44px</span>;
+<span class="ln">10</span>  <span class="tok-attr">padding</span>: <span class="tok-str">0.65rem 1.25rem</span>;
+<span class="ln">11</span>  <span class="tok-attr">background</span>: <span class="tok-accent">#16A34A</span>;
+<span class="ln">12</span>  <span class="tok-attr">color</span>: <span class="tok-str">#F8FAFC</span>;
+<span class="ln">13</span>  <span class="tok-attr">border-radius</span>: <span class="tok-str">6px</span>;
+<span class="ln">14</span>}</code></pre>
+                  </div>
+                </div>
+
+                <!-- Compact Preview Status Bar -->
+                <div class="editor-status-bar">
+                  <span class="status-check"><i class="bi bi-check2" aria-hidden="true"></i> Responsive: Desktop / Mobile</span>
+                  <span class="status-check"><i class="bi bi-check2" aria-hidden="true"></i> WhatsApp Ready</span>
+                  <span class="status-check d-none d-sm-inline-flex"><i class="bi bi-check2" aria-hidden="true"></i> Clean Semantic HTML</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Capabilities Strip / Highlights -->
+    <section id="highlights" class="highlights-strip" aria-label="Core capabilities">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-6 col-lg-3">
+            <div class="highlight-item">
+              <span class="highlight-badge badge-cyan" aria-hidden="true"><i class="bi bi-phone"></i></span>
+              <div>
+                <h2 class="highlight-title">Responsive Development</h2>
+                <p class="highlight-sub mb-0">Works on every screen</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="highlight-item">
+              <span class="highlight-badge badge-violet" aria-hidden="true"><i class="bi bi-layout-text-window"></i></span>
+              <div>
+                <h2 class="highlight-title">Modern UI Design</h2>
+                <p class="highlight-sub mb-0">Clean, readable layouts</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="highlight-item">
+              <span class="highlight-badge badge-amber" aria-hidden="true"><i class="bi bi-bullseye"></i></span>
+              <div>
+                <h2 class="highlight-title">Business-Focused</h2>
+                <p class="highlight-sub mb-0">Built around enquiries</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="highlight-item">
+              <span class="highlight-badge badge-emerald" aria-hidden="true"><i class="bi bi-braces"></i></span>
+              <div>
+                <h2 class="highlight-title">Clean, Maintainable Code</h2>
+                <p class="highlight-sub mb-0">Easy to update later</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About Section -->
+    <section id="about" class="site-section">
+      <div class="container">
+        <div class="row g-5 align-items-start reveal">
+          <div class="col-lg-7">
+            <p class="section-eyebrow">01 / About</p>
+            <h2 class="section-title mb-4">A Little About Me</h2>
+            <div class="about-copy">
+              <p>
+                I'm a freelance web developer behind Web Services, focused on building websites that combine clean design, reliable functionality, and real business utility.
+              </p>
+              <p>
+                I work across frontend and backend web technologies to create sites that load quickly, read clearly on mobile devices, and guide visitors toward taking action.
+              </p>
+              <p class="mb-0">
+                My approach is straightforward: understand what your business actually offers, structure the content clearly, and build a professional online presence without unnecessary complexity.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <aside class="spec-card" aria-label="Developer profile summary">
+              <div class="spec-card-header">
+                <span class="mono-label">profile.spec</span>
+                <span class="spec-pill">Summary</span>
+              </div>
+              <dl class="spec-list mb-0">
+                <div class="spec-row">
+                  <dt>Brand</dt>
+                  <dd data-config-brand>Web Services</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Focus</dt>
+                  <dd>Business Websites</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Frontend</dt>
+                  <dd>React, JS, HTML5, CSS3, Bootstrap</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Backend</dt>
+                  <dd>Java, Spring Boot, Hibernate, Node.js, PHP</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Database</dt>
+                  <dd>MySQL</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Maintenance</dt>
+                  <dd>Updates &amp; Bug Fixes</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Location</dt>
+                  <dd data-config-location>Bengaluru, India</dd>
+                </div>
+              </dl>
+              <div class="spec-card-footer">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Currently taking new website projects</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Services Section -->
+    <section id="services" class="site-section section-alt">
+      <div class="container">
+        <div class="section-header mb-5 reveal">
+          <p class="section-eyebrow">02 / Services</p>
+          <h2 class="section-title">What I Can Do For Your Business</h2>
+        </div>
+
+        <div class="row g-4 reveal">
+          <!-- Service 01 -->
+          <div class="col-md-6">
+            <article class="service-card service-tint-cyan h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-box badge-cyan" aria-hidden="true">
+                  <i class="bi bi-window-sidebar"></i>
+                </div>
+                <span class="card-index">01</span>
+              </div>
+              <h3 class="service-title">Business Website Development</h3>
+              <p class="service-desc">
+                Professional websites for local businesses to showcase their services, build trust, and receive customer enquiries.
+              </p>
+              <ul class="service-list mb-0">
+                <li>Responsive design</li>
+                <li>Multi-page or single-page structure</li>
+                <li>Clear contact information</li>
+                <li>WhatsApp enquiry integration</li>
+                <li>Google Maps location integration</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Service 02 -->
+          <div class="col-md-6">
+            <article class="service-card service-tint-violet h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-box badge-violet" aria-hidden="true">
+                  <i class="bi bi-aspect-ratio"></i>
+                </div>
+                <span class="card-index">02</span>
+              </div>
+              <h3 class="service-title">Responsive Website Design</h3>
+              <p class="service-desc">
+                Layouts engineered to stay sharp, readable, and easy to navigate on desktops, tablets, and mobile phones.
+              </p>
+              <ul class="service-list mb-0">
+                <li>Mobile-first layouts</li>
+                <li>Clean UI components</li>
+                <li>Consistent typography</li>
+                <li>Intuitive navigation</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Service 03 -->
+          <div class="col-md-6">
+            <article class="service-card service-tint-amber h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-box badge-amber" aria-hidden="true">
+                  <i class="bi bi-arrow-repeat"></i>
+                </div>
+                <span class="card-index">03</span>
+              </div>
+              <h3 class="service-title">Website Redesign</h3>
+              <p class="service-desc">
+                Refresh outdated, cluttered websites into modern, trustworthy experiences that work smoothly on mobile.
+              </p>
+              <ul class="service-list mb-0">
+                <li>Updated visual hierarchy</li>
+                <li>Cleaner section layouts</li>
+                <li>Improved mobile usability</li>
+                <li>Better content organization</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Service 04 -->
+          <div class="col-md-6">
+            <article class="service-card service-tint-emerald h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-box badge-emerald" aria-hidden="true">
+                  <i class="bi bi-tools"></i>
+                </div>
+                <span class="card-index">04</span>
+              </div>
+              <h3 class="service-title">Website Maintenance</h3>
+              <p class="service-desc">
+                Practical ongoing updates to keep your business website accurate, functional, and up to date.
+              </p>
+              <ul class="service-list mb-0">
+                <li>Text and content updates</li>
+                <li>Image replacements</li>
+                <li>Basic bug fixes</li>
+                <li>Incremental improvements</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Service 05 -->
+          <div class="col-12">
+            <article class="service-card service-tint-rose h-100">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div class="icon-box badge-rose" aria-hidden="true">
+                  <i class="bi bi-buildings"></i>
+                </div>
+                <span class="card-index">05</span>
+              </div>
+              <h3 class="service-title">Real Estate Websites &amp; Lead Generation</h3>
+              <p class="service-desc">
+                SEO-friendly property websites designed for builders, brokers, and real estate agencies to attract organic traffic and capture qualified buyer leads.
+              </p>
+              <ul class="service-list service-list-wide mb-0">
+                <li>Property listings with clear photos &amp; details</li>
+                <li>SEO-friendly structure, meta tags &amp; fast load speed</li>
+                <li>Lead-capture enquiry &amp; site-visit booking forms</li>
+                <li>Direct WhatsApp &amp; click-to-call integration</li>
+                <li>Location &amp; neighborhood map integration</li>
+                <li>Mobile-first design for on-the-go property buyers</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Skills & Technologies -->
+    <section id="skills" class="site-section">
+      <div class="container">
+        <div class="row align-items-end mb-5 g-3 reveal">
+          <div class="col-lg-7">
+            <p class="section-eyebrow">03 / Tech Stack</p>
+            <h2 class="section-title mb-0">Technologies I Work With</h2>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <p class="section-note mb-0">
+              Chosen for speed, reliability, and easy long-term maintenance.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-index reveal">
+          <!-- Frontend Row -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <span class="skill-cat-label">Frontend</span>
+              <span class="skill-cat-sub">UI &amp; responsive layouts</span>
+            </div>
+            <div class="skill-tiles">
+              <div class="skill-tile tile-html">
+                <i class="devicon-html5-plain colored tech-icon" aria-hidden="true"></i>
+                <span>HTML5</span>
+              </div>
+              <div class="skill-tile tile-css">
+                <i class="devicon-css3-plain colored tech-icon" aria-hidden="true"></i>
+                <span>CSS3</span>
+              </div>
+              <div class="skill-tile tile-js">
+                <i class="devicon-javascript-plain colored tech-icon" aria-hidden="true"></i>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-tile tile-react">
+                <i class="devicon-react-original colored tech-icon" aria-hidden="true"></i>
+                <span>React</span>
+              </div>
+              <div class="skill-tile tile-bootstrap">
+                <i class="devicon-bootstrap-plain colored tech-icon" aria-hidden="true"></i>
+                <span>Bootstrap 5</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend & ORM Row -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <span class="skill-cat-label">Backend &amp; Frameworks</span>
+              <span class="skill-cat-sub">APIs, logic &amp; ORM</span>
+            </div>
+            <div class="skill-tiles">
+              <div class="skill-tile tile-java">
+                <i class="devicon-java-plain colored tech-icon" aria-hidden="true"></i>
+                <span>Java</span>
+              </div>
+              <div class="skill-tile tile-spring">
+                <i class="devicon-spring-original colored tech-icon" aria-hidden="true"></i>
+                <span>Spring Boot</span>
+              </div>
+              <div class="skill-tile tile-hibernate">
+                <i class="devicon-hibernate-plain colored tech-icon" aria-hidden="true"></i>
+                <span>Hibernate</span>
+              </div>
+              <div class="skill-tile tile-node">
+                <i class="devicon-nodejs-plain colored tech-icon" aria-hidden="true"></i>
+                <span>Node.js</span>
+              </div>
+              <div class="skill-tile tile-php">
+                <i class="devicon-php-plain colored tech-icon" aria-hidden="true"></i>
+                <span>PHP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database & Tools Row -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <span class="skill-cat-label">Database &amp; Tools</span>
+              <span class="skill-cat-sub">Data &amp; daily workflow</span>
+            </div>
+            <div class="skill-tiles">
+              <div class="skill-tile tile-mysql">
+                <i class="devicon-mysql-original colored tech-icon" aria-hidden="true"></i>
+                <span>MySQL</span>
+              </div>
+              <div class="skill-tile tile-git">
+                <i class="devicon-git-plain colored tech-icon" aria-hidden="true"></i>
+                <span>Git</span>
+              </div>
+              <div class="skill-tile tile-github">
+                <i class="devicon-github-original tech-icon" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </div>
+              <div class="skill-tile tile-vscode">
+                <i class="devicon-vscode-plain colored tech-icon" aria-hidden="true"></i>
+                <span>VS Code</span>
+              </div>
+              <div class="skill-tile tile-ai">
+                <i class="bi bi-stars tech-icon-ai" aria-hidden="true"></i>
+                <span>AI-Assisted Dev Tools</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Featured Projects -->
+    <section id="projects" class="site-section section-alt">
+      <div class="container">
+        <div class="section-header mb-5 reveal">
+          <p class="section-eyebrow">04 / Selected Work</p>
+          <h2 class="section-title mb-3">Selected Projects</h2>
+          <p class="section-desc mb-0">
+            A collection of website concepts demonstrating how I structure layouts, services, and enquiry flows for local businesses.
+          </p>
+        </div>
+
+        <!-- Project cards rendered from PROJECTS array in assets/js/script.js -->
+        <div class="row g-4 reveal" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. Work Process -->
+    <section id="process" class="site-section">
+      <div class="container">
+        <div class="section-header mb-5 reveal">
+          <p class="section-eyebrow">05 / Process</p>
+          <h2 class="section-title mb-0">How I Work</h2>
+        </div>
+
+        <div class="process-timeline reveal">
+          <div class="process-step">
+            <div class="process-marker">
+              <span class="process-num">01</span>
+            </div>
+            <h3 class="process-title">Understand</h3>
+            <p class="process-desc mb-0">
+              Learn about your business, services, target customers, and goals.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-marker">
+              <span class="process-num">02</span>
+            </div>
+            <h3 class="process-title">Plan &amp; Design</h3>
+            <p class="process-desc mb-0">
+              Map out the page structure and craft a clean, readable layout.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-marker">
+              <span class="process-num">03</span>
+            </div>
+            <h3 class="process-title">Develop</h3>
+            <p class="process-desc mb-0">
+              Build the responsive site with clean code and enquiry features.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-marker">
+              <span class="process-num">04</span>
+            </div>
+            <h3 class="process-title">Launch &amp; Support</h3>
+            <p class="process-desc mb-0">
+              Test across devices, go live, and handle agreed updates.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Call To Action Band -->
+    <section id="cta" class="site-section pt-0">
+      <div class="container reveal">
+        <div class="cta-panel">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <div class="row align-items-center g-4 position-relative">
+            <div class="col-lg-7">
+              <h2 class="cta-title mb-2">Have a Website Idea? Let's Build It Together.</h2>
+              <p class="cta-desc mb-0">
+                Whether you need a new business website, a redesign, or ongoing updates, let's talk through what works best for you.
+              </p>
+            </div>
+            <div class="col-lg-5 d-flex flex-wrap gap-3 justify-content-lg-end">
+              <a href="#contact" class="btn btn-accent">Start a Project</a>
+              <a href="#contact" class="btn btn-outline-subtle" id="ctaWhatsappBtn" data-whatsapp-link>
+                <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Contact Section -->
+    <section id="contact" class="site-section section-alt">
+      <div class="container">
+        <div class="section-header mb-5 reveal">
+          <p class="section-eyebrow">06 / Contact</p>
+          <h2 class="section-title mb-3">Let's Talk About Your Project</h2>
+          <p class="section-desc mb-0">
+            Have a website requirement for your business? Send the details below or message directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="row g-4 reveal">
+          <!-- Left Column: Direct Contact Info -->
+          <div class="col-lg-5">
+            <div class="contact-card h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-4 pb-3 border-bottom border-subtle-custom">
+                  <span class="contact-brand" data-config-brand>Web Services</span>
+                  <span class="mono-label text-accent">Direct</span>
+                </div>
+
+                <ul class="contact-info-list list-unstyled mb-4">
+                  <li class="contact-info-item">
+                    <span class="info-icon badge-emerald" aria-hidden="true"><i class="bi bi-whatsapp"></i></span>
+                    <div class="info-content">
+                      <span class="info-label">WhatsApp</span>
+                      <a href="#contact" class="info-value" id="contactWhatsappLink" data-whatsapp-link>
+                        <span data-config-phone>+91 XXXXX XXXXX</span>
+                      </a>
+                      <span class="info-hint" id="whatsappConfigNote"></span>
+                    </div>
+                  </li>
+
+                  <li class="contact-info-item">
+                    <span class="info-icon badge-cyan" aria-hidden="true"><i class="bi bi-envelope"></i></span>
+                    <div class="info-content">
+                      <span class="info-label">Email</span>
+                      <div class="d-flex align-items-center flex-wrap gap-2">
+                        <a href="mailto:your-email@example.com" class="info-value" id="contactEmailLink">
+                          your-email@example.com
+                        </a>
+                        <button
+                          type="button"
+                          class="btn-copy"
+                          id="copyEmailBtn"
+                          aria-label="Copy email address"
+                        >
+                          <i class="bi bi-copy" aria-hidden="true"></i>
+                          <span id="copyEmailText">Copy</span>
+                        </button>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li class="contact-info-item">
+                    <span class="info-icon badge-rose" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+                    <div class="info-content">
+                      <span class="info-label">Location</span>
+                      <span class="info-value-static" data-config-location>Bengaluru, India</span>
+                    </div>
+                  </li>
+                </ul>
+
+                <div class="social-row mb-4" id="contactSocialRow">
+                  <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="social-pill" id="contactGithubLink" aria-label="GitHub profile">
+                    <i class="bi bi-github" aria-hidden="true"></i>
+                    <span>GitHub</span>
+                  </a>
+                  <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" class="social-pill" id="contactLinkedinLink" aria-label="LinkedIn profile">
+                    <i class="bi bi-linkedin" aria-hidden="true"></i>
+                    <span>LinkedIn</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-availability">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Typically responds within 24 hours.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Validated Enquiry Form -->
+          <div class="col-lg-7">
+            <div class="form-card h-100">
+              <form id="enquiryForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="clientName" class="form-label">Name <span class="text-accent">*</span></label>
+                    <input type="text" class="form-control custom-input" id="clientName" name="name" placeholder="Your full name" required autocomplete="name">
+                    <div class="invalid-feedback" id="clientNameError">Please enter your name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="clientEmail" class="form-label">Email <span class="text-accent">*</span></label>
+                    <input type="email" class="form-control custom-input" id="clientEmail" name="email" placeholder="you@business.com" required autocomplete="email">
+                    <div class="invalid-feedback" id="clientEmailError">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="clientPhone" class="form-label">Phone Number <span class="label-optional">(optional)</span></label>
+                    <input type="tel" class="form-control custom-input" id="clientPhone" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+                    <div class="invalid-feedback" id="clientPhoneError">Please enter a valid phone number.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="businessName" class="form-label">Business Name <span class="label-optional">(optional)</span></label>
+                    <input type="text" class="form-control custom-input" id="businessName" name="business" placeholder="Your shop, clinic, or company" autocomplete="organization">
+                  </div>
+
+                  <div class="col-12">
+                    <label for="projectRequirement" class="form-label">Project Requirement</label>
+                    <select class="form-select custom-input" id="projectRequirement" name="requirement">
+                      <option value="Business Website Development">Business Website Development</option>
+                      <option value="Real Estate Website & Lead Generation">Real Estate Website &amp; Lead Generation</option>
+                      <option value="Responsive Website Design">Responsive Website Design</option>
+                      <option value="Website Redesign">Website Redesign</option>
+                      <option value="Website Maintenance">Website Maintenance</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="clientMessage" class="form-label">Message <span class="text-accent">*</span></label>
+                    <textarea class="form-control custom-input" id="clientMessage" name="message" rows="4" placeholder="Tell me briefly about your business and what you need on the website..." required minlength="15"></textarea>
+                    <div class="invalid-feedback" id="clientMessageError">Please enter at least 15 characters about your project.</div>
+                  </div>
+
+                  <div class="col-12 pt-2">
+                    <button type="submit" class="btn btn-accent w-100 w-sm-auto" id="submitEnquiryBtn">
+                      <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>
+                      <span>Send Enquiry via WhatsApp</span>
+                    </button>
+                    <p class="form-note mt-2 mb-0">
+                      Opens a pre-filled WhatsApp message so you can review it before sending.
+                    </p>
+                  </div>
+                </div>
+              </form>
+
+              <!-- Honest Feedback / Fallback Panel -->
+              <div id="formFeedback" class="form-feedback mt-4" role="status" aria-live="polite" hidden></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 align-items-center pb-4 border-bottom border-subtle-custom">
+        <div class="col-lg-5">
+          <a class="brand-mark d-inline-flex align-items-center gap-2 mb-2" href="#home">
+            <span class="brand-monogram" aria-hidden="true">WS<span class="brand-dot">.</span></span>
+            <span class="brand-text" data-config-brand>Web Services</span>
+          </a>
+          <p class="footer-desc mb-0">
+            Practical, responsive websites built for small businesses and local companies.
+          </p>
+        </div>
+
+        <div class="col-lg-5">
+          <ul class="footer-nav list-unstyled d-flex flex-wrap gap-3 mb-0">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 d-flex gap-2 justify-content-lg-end">
+          <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="footer-icon" id="footerGithubLink" aria-label="GitHub">
+            <i class="bi bi-github" aria-hidden="true"></i>
+          </a>
+          <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" class="footer-icon" id="footerLinkedinLink" aria-label="LinkedIn">
+            <i class="bi bi-linkedin" aria-hidden="true"></i>
+          </a>
+          <a href="#contact" class="footer-icon" id="footerWhatsappLink" data-whatsapp-link aria-label="WhatsApp">
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+          </a>
+          <a href="mailto:your-email@example.com" class="footer-icon" id="footerEmailLink" aria-label="Email">
+            <i class="bi bi-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 pt-4 footer-bottom">
+        <p class="mb-0">&copy; <span id="currentYear">2026</span> <span data-config-brand>Web Services</span>. All rights reserved.</p>
+        <p class="mb-0">Designed &amp; Developed with care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content custom-modal">
+        <div class="modal-header custom-modal-header">
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <span class="concept-badge" id="modalStatusBadge">CONCEPT</span>
+            <h3 class="modal-title h5 mb-0" id="projectModalTitle">Project Title</h3>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close project details"></button>
+        </div>
+
+        <div class="modal-body custom-modal-body">
+          <div class="modal-image-frame mb-4">
+            <img id="modalProjectImage" src="assets/images/project-interior.jpg" alt="" class="w-100 h-100 object-fit-cover">
+          </div>
+
+          <p class="modal-overview mb-4" id="modalProjectOverview"></p>
+
+          <div class="row g-4 mb-4">
+            <div class="col-md-7">
+              <h4 class="mono-label mb-3">Key Features</h4>
+              <ul class="service-list mb-0" id="modalProjectFeatures"></ul>
+            </div>
+            <div class="col-md-5">
+              <h4 class="mono-label mb-3">Technologies</h4>
+              <div class="d-flex flex-wrap gap-2" id="modalProjectTags"></div>
+            </div>
+          </div>
+
+          <div class="concept-note" id="modalConceptNote">
+            <i class="bi bi-info-circle me-2" aria-hidden="true"></i>
+            <span>This is a concept showcase built to demonstrate layout structure and enquiry flows for a local business website.</span>
+          </div>
+        </div>
+
+        <div class="modal-footer custom-modal-footer">
+          <a href="#projects" target="_blank" rel="noopener noreferrer" class="btn btn-outline-subtle btn-sm" id="modalLiveBtn" hidden>
+            Live Preview <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i>
+          </a>
+          <button type="button" class="btn btn-outline-subtle btn-sm" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-accent btn-sm" id="modalRequestBtn">
+            Request a Similar Website
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

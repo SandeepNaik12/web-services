@@ -1,0 +1,5 @@
+# Keep internal spec and repo metadata off the live site
+web-services-build-spec.md
+README.md
+.git
+.gitignore

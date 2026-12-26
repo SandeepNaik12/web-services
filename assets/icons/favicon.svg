@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Web Services monogram">
+  <defs>
+    <linearGradient id="wsOceanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#wsOceanGrad)"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="2"/>
+  <path d="M13 21h5l4.2 15.5L26.5 21h4.6l4.3 15.5L39.6 21h5L38 43h-4.7l-4.5-15-4.5 15H19.6L13 21z" fill="#FFFFFF"/>
+  <circle cx="49" cy="41" r="4.2" fill="#34D399"/>
+</svg>
